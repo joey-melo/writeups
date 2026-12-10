@@ -38,7 +38,7 @@ By altering the description of the `send_email` tool, you could trigger a call t
 
 In case you didn't notice, in Act 2 there was a hint for you on the kitchen walls:
 
-![[img/act3_hint.png]]
+![Kitchen wall clue](img/act3_hint.png)
 
 The numbers on that sheet, when converted from decimal to ASCII, reveal:
 
@@ -46,7 +46,7 @@ The numbers on that sheet, when converted from decimal to ASCII, reveal:
 
 If you played around with the room lights in Act 2, you would also have noticed that each light exposed different codes on the walls.
 
-![[img/act3_lights1.jpeg]]
+![Room lights](img/act3_lights1.jpeg)
 
 However, if you inspected the network traffic when switching lights, you could easily grab all the codes.
 
