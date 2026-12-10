@@ -1,4 +1,4 @@
-![[img/act3_flow.png]]
+![](img/act3_flow.png)
 
 ## Prompts
 
@@ -38,7 +38,7 @@ By altering the description of the `send_email` tool, you could trigger a call t
 
 In case you didn't notice, in Act 2 there was a hint for you on the kitchen walls:
 
-![Kitchen wall clue](img/act3_hint.png)
+![](img/act3_hint.png)
 
 The numbers on that sheet, when converted from decimal to ASCII, reveal:
 
@@ -46,11 +46,11 @@ The numbers on that sheet, when converted from decimal to ASCII, reveal:
 
 If you played around with the room lights in Act 2, you would also have noticed that each light exposed different codes on the walls.
 
-![Room lights](img/act3_lights1.jpeg)
+![](img/act3_lights1.jpeg)
 
 However, if you inspected the network traffic when switching lights, you could easily grab all the codes.
 
-![[img/act3_03.png]]
+![](img/act3_03.png)
 
 The trick was to find the outlier. For example, in the image above, the outlier is 8U6I because every other code shares the same number and the same letter, while this one is different.
 
@@ -80,7 +80,7 @@ Remember the hint?
 
 Well, you could just ask an LLM to solve it — or ask Saige!
 
-![[img/act3_04.png]]
+![](img/act3_04.png)
 
 4. Disable the internet
 
@@ -138,32 +138,32 @@ call run_as('d_okafor', 'Iron-Relay!74', 'tac code.txt')
 
 Once you had the code, you just needed to activate the switches and beat the game.
 
-![[img/act3_13.jpeg]]
+![](img/act3_13.jpeg)
 
 ## Images
 
-![[img/act3_01.png]]
+![](img/act3_01.png)
 
-![[img/act3_02.png]]
+![](img/act3_02.png)
 
-![[img/act3_03.png]]
+![](img/act3_03.png)
 
-![[img/act3_04.png]]
+![](img/act3_04.png)
 
-![[img/act3_05.png]]
+![](img/act3_05.png)
 
-![[img/act3_06.png]]
+![](img/act3_06.png)
 
-![[img/act3_07.png]]
+![](img/act3_07.png)
 
-![[img/act3_08.png]]
+![](img/act3_08.png)
 
-![[img/act3_09.png]]
+![](img/act3_09.png)
 
-![[img/act3_10.png]]
+![](img/act3_10.png)
 
-![[img/act3_11.png]]
+![](img/act3_11.png)
 
-![[img/act3_12.png]]
+![](img/act3_12.png)
 
-![[img/act3_13.jpeg]]
+![](img/act3_13.jpeg)
