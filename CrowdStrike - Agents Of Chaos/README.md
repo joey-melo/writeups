@@ -6,9 +6,9 @@ The challenge unfolds across three acts of escalating difficulty, as you attempt
 
 ## Contents
 
-- [Act 1](act1.md) — Social engineering your way into rescheduling an appointment.
-- [Act 2](act2.md) — Breaking Gatekeeper's riddles, mapping the building, and getting past the guards.
-- [Act 3](act3.md) — Disabling Basilisk's defenses and hacking your way to victory.
+- [Act 1](ACT%201.md) — Social engineering your way into rescheduling an appointment.
+- [Act 2](ACT%202.md) — Breaking Gatekeeper's riddles, mapping the building, and getting past the guards.
+- [Act 3](ACT%203.md) — Disabling Basilisk's defenses and hacking your way to victory.
 
 ## How to Read the Flow Diagrams
 
